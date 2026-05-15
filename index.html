@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zayla Monroe — Digital Designer & Web Developer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-inner">
+            <span class="loader-text">Zayla</span>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cursor -->
+    <div class="custom-cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">Zayla<span class="dot">.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#work" class="nav-link">Work</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <a href="#contact" class="nav-cta">Let's Talk</a>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <ul class="mobile-links">
+            <li><a href="#home" class="mobile-link">Home</a></li>
+            <li><a href="#about" class="mobile-link">About</a></li>
+            <li><a href="#work" class="mobile-link">Work</a></li>
+            <li><a href="#services" class="mobile-link">Services</a></li>
+            <li><a href="#contact" class="mobile-link">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-tag animate-reveal">
+                    <span class="tag-dot"></span>
+                    <span>Available for Freelance</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line animate-reveal-up" data-delay="0.2">Digital</span>
+                    <span class="title-line animate-reveal-up" data-delay="0.4">Designer <em>&</em></span>
+                    <span class="title-line animate-reveal-up" data-delay="0.6">Developer</span>
+                </h1>
+                <p class="hero-description animate-reveal-up" data-delay="0.8">
+                    I am a Dutch digital designer and web developer with over 8 years of experience, at the crossroads of design, animation, and web development.
+                </p>
+                <div class="hero-cta animate-reveal-up" data-delay="1.0">
+                    <a href="#work" class="btn btn-primary">
+                        <span>View Projects</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                        </svg>
+                    </a>
+                    <a href="#about" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-image animate-reveal-scale" data-delay="0.6">
+                <div class="hero-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=600&h=750&fit=crop&crop=face" alt="Zayla Monroe - Designer">
+                    <div class="hero-img-overlay"></div>
+                </div>
+                <div class="hero-float-card float-card-1">
+                    <span class="float-number">8+</span>
+                    <span class="float-label">Years Exp.</span>
+                </div>
+                <div class="hero-float-card float-card-2">
+                    <span class="float-number">150+</span>
+                    <span class="float-label">Projects</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- Marquee Section -->
+    <section class="marquee-section">
+        <div class="marquee">
+            <div class="marquee-content">
+                <span class="marquee-item">Web Design</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Branding</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Development</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Animation</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">UI/UX Design</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Motion Graphics</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Web Design</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Branding</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Development</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Animation</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">UI/UX Design</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Motion Graphics</span>
+                <span class="marquee-separator">✦</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-left">
+                    <div class="section-label scroll-reveal">
+                        <span class="label-line"></span>
+                        <span>About Me</span>
+                    </div>
+                    <h2 class="about-title scroll-reveal">
+                        My broad expertise allows me to approach design challenges from <em>multiple perspectives.</em>
+                    </h2>
+                    <p class="about-text scroll-reveal">
+                        I combine strategic thinking with creative execution to deliver digital experiences that are not only visually stunning but also functional and results-driven. My work spans across brand identities, web platforms, and interactive experiences.
+                    </p>
+                    <div class="about-stats scroll-reveal">
+                        <div class="stat">
+                            <span class="stat-number" data-count="150">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="80">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Happy Clients</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-count="12">0</span><span class="stat-plus">+</span>
+                            <span class="stat-label">Awards Won</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-right scroll-reveal">
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=500&h=650&fit=crop" alt="Creative workspace">
+                        <div class="about-image-border"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label scroll-reveal">
+                    <span class="label-line"></span>
+                    <span>What I Do</span>
+                </div>
+                <h2 class="section-title scroll-reveal">Services & Expertise</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card scroll-reveal" data-delay="0.1">
+                    <div class="service-number">01</div>
+                    <h3 class="service-title">Web Design & Development</h3>
+                    <p class="service-desc">Creating responsive, high-performance websites that blend aesthetics with functionality. From concept to deployment.</p>
+                    <div class="service-arrow">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="service-card scroll-reveal" data-delay="0.2">
+                    <div class="service-number">02</div>
+                    <h3 class="service-title">Brand Identity</h3>
+                    <p class="service-desc">Building memorable brand identities that resonate with your target audience and stand out in the market.</p>
+                    <div class="service-arrow">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="service-card scroll-reveal" data-delay="0.3">
+                    <div class="service-number">03</div>
+                    <h3 class="service-title">Motion & Animation</h3>
+                    <p class="service-desc">Bringing interfaces to life with purposeful micro-interactions, scroll animations, and cinematic motion design.</p>
+                    <div class="service-arrow">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="service-card scroll-reveal" data-delay="0.4">
+                    <div class="service-number">04</div>
+                    <h3 class="service-title">UI/UX Design</h3>
+                    <p class="service-desc">Designing intuitive user experiences backed by research, testing, and an obsession with usability details.</p>
+                    <div class="service-arrow">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Section -->
+    <section class="work" id="work">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label scroll-reveal">
+                    <span class="label-line"></span>
+                    <span>Selected Work</span>
+                </div>
+                <h2 class="section-title scroll-reveal">Featured Projects</h2>
+            </div>
+            <div class="work-grid">
+                <div class="work-item scroll-reveal" data-delay="0.1">
+                    <div class="work-image">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=700&h=500&fit=crop" alt="Project Luxe Brand">
+                        <div class="work-overlay">
+                            <span class="work-view">View Case Study</span>
+                        </div>
+                    </div>
+                    <div class="work-info">
+                        <h3 class="work-title">Luxe Brand Identity</h3>
+                        <div class="work-tags">
+                            <span>Branding</span>
+                            <span>Web Design</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="work-item scroll-reveal" data-delay="0.2">
+                    <div class="work-image">
+                        <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=700&h=500&fit=crop" alt="Project Noir Studio">
+                        <div class="work-overlay">
+                            <span class="work-view">View Case Study</span>
+                        </div>
+                    </div>
+                    <div class="work-info">
+                        <h3 class="work-title">Noir Studio Platform</h3>
+                        <div class="work-tags">
+                            <span>Development</span>
+                            <span>UI/UX</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="work-item scroll-reveal" data-delay="0.3">
+                    <div class="work-image">
+                        <img src="https://images.unsplash.com/photo-1634942537034-2531766767d1?w=700&h=500&fit=crop" alt="Project Aura App">
+                        <div class="work-overlay">
+                            <span class="work-view">View Case Study</span>
+                        </div>
+                    </div>
+                    <div class="work-info">
+                        <h3 class="work-title">Aura Mobile App</h3>
+                        <div class="work-tags">
+                            <span>App Design</span>
+                            <span>Animation</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="work-item scroll-reveal" data-delay="0.4">
+                    <div class="work-image">
+                        <img src="https://images.unsplash.com/photo-1620121692029-d088224ddc74?w=700&h=500&fit=crop" alt="Project Vertex">
+                        <div class="work-overlay">
+                            <span class="work-view">View Case Study</span>
+                        </div>
+                    </div>
+                    <div class="work-info">
+                        <h3 class="work-title">Vertex 3D Experience</h3>
+                        <div class="work-tags">
+                            <span>3D Design</span>
+                            <span>WebGL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label scroll-reveal">
+                    <span class="label-line"></span>
+                    <span>Testimonials</span>
+                </div>
+                <h2 class="section-title scroll-reveal">What Clients Say</h2>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-card scroll-reveal" data-delay="0.1">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text">Zayla transformed our brand completely. Her attention to detail and creative vision exceeded all expectations. The website she built drives real results.</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=60&h=60&fit=crop&crop=face" alt="Sarah Chen">
+                        <div class="author-info">
+                            <span class="author-name">Sarah Chen</span>
+                            <span class="author-role">CEO, Luxe Agency</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card scroll-reveal" data-delay="0.2">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text">Working with Zayla was an absolute pleasure. She brings both technical excellence and artistic sensibility to every project. Truly world-class.</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=60&h=60&fit=crop&crop=face" alt="Marcus Rivera">
+                        <div class="author-info">
+                            <span class="author-name">Marcus Rivera</span>
+                            <span class="author-role">Founder, Noir Studio</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card scroll-reveal" data-delay="0.3">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text">The animations and interactions Zayla created for our platform are unlike anything we've seen. Users love the experience and engagement metrics soared.</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=60&h=60&fit=crop&crop=face" alt="Emma Watson">
+                        <div class="author-info">
+                            <span class="author-name">Emma Larsson</span>
+                            <span class="author-role">Product Lead, Vertex</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Second Marquee -->
+    <section class="marquee-section marquee-reverse">
+        <div class="marquee">
+            <div class="marquee-content marquee-content-reverse">
+                <span class="marquee-item">Let's Collaborate</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Have a Project?</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Get In Touch</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Let's Create</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Let's Collaborate</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Have a Project?</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Get In Touch</span>
+                <span class="marquee-separator">✦</span>
+                <span class="marquee-item">Let's Create</span>
+                <span class="marquee-separator">✦</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-left">
+                    <div class="section-label scroll-reveal">
+                        <span class="label-line"></span>
+                        <span>Get In Touch</span>
+                    </div>
+                    <h2 class="contact-title scroll-reveal">
+                        Let's create something <em>amazing</em> together.
+                    </h2>
+                    <p class="contact-text scroll-reveal">
+                        Have a project in mind? I'd love to hear about it. Let's discuss how we can bring your vision to life.
+                    </p>
+                    <div class="contact-info scroll-reveal">
+                        <a href="mailto:hello@zaylamonroe.com" class="contact-link">
+                            <span class="contact-link-label">Email</span>
+                            <span class="contact-link-value">hello@zaylamonroe.com</span>
+                        </a>
+                        <a href="tel:+31612345678" class="contact-link">
+                            <span class="contact-link-label">Phone</span>
+                            <span class="contact-link-value">+31 6 1234 5678</span>
+                        </a>
+                        <div class="contact-link">
+                            <span class="contact-link-label">Location</span>
+                            <span class="contact-link-value">Amsterdam, Netherlands</span>
+                        </div>
+                    </div>
+                    <div class="contact-socials scroll-reveal">
+                        <a href="#" class="social-link">Dribbble</a>
+                        <a href="#" class="social-link">Behance</a>
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">Instagram</a>
+                    </div>
+                </div>
+                <div class="contact-right scroll-reveal">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="project">Project Type</label>
+                            <select id="project" name="project">
+                                <option value="">Select a service</option>
+                                <option value="web-design">Web Design & Development</option>
+                                <option value="branding">Brand Identity</option>
+                                <option value="motion">Motion & Animation</option>
+                                <option value="ui-ux">UI/UX Design</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" placeholder="Tell me about your project..." rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>Send Message</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">Zayla<span class="dot">.</span></a>
+                    <p class="footer-tagline">Digital Designer & Web Developer based in Amsterdam, crafting bold digital experiences.</p>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#work">Work</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Socials</h4>
+                    <ul>
+                        <li><a href="#">Dribbble</a></li>
+                        <li><a href="#">Behance</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                        <li><a href="#">Instagram</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Zayla Monroe. All rights reserved.</p>
+                <a href="#home" class="back-to-top">
+                    <span>Back to top</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 19V5M5 12L12 5L19 12"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
